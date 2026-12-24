@@ -1,0 +1,6 @@
+{
+  "name": "Google Maps AI – Smart Travel Planner",
+  "description": "A dark navy and white road trip planning dashboard with interactive Google Maps routing, destination discovery, saved itineraries, and an INR budget calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
